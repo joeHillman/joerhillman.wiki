@@ -1,1 +1,5 @@
-Welcome to the joerhillman wiki!
+Home Ownership [[./homeOwnership/homeOwnership]]
+Javascript [[./javascript/javascript]]
+Typescript [[./typescript/typescript]]
+ZettelKasten [[zettleKasten]]
+
